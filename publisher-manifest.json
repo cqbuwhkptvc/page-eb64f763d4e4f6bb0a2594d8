@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "811e8d0a305fbab10fcd8b59",
+  "owner": "cqbuwhkptvc",
+  "repo": "page-eb64f763d4e4f6bb0a2594d8",
+  "title": "kawakityy",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "eb64f763d4e4f6bb0a2594d8",
+      "a": "kawakityy",
+      "b": "2027官方最新地址导航",
+      "entity": "kawakityy",
+      "brand": "kawakityy",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "85c5e052b1cc97f8349b936774afe91994a8ac31a6d456ef6447d8c9c13ec5aa",
+      "content": {
+        "primary_entity": "kawakityy",
+        "keyword1": "kawakityy",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版和团队版三档订阅，月流量从 100GB 到 1000GB，支持 3 至 20 台设备同时在线，并配有 IPLC 专线与原生流媒体解锁能力，适合按自身设备数和流量需求选择合适的周期。",
+          "AI_HERO_SUBTITLE": "按设备与流量选对套餐",
+          "AI_HERO_INTRO": "kawakityy 面向需要稳定海外网络接入的用户，按流量和设备数量划分三档订阅。基础版满足轻量使用，旗舰版带 IPLC 专线与游戏加速优化，团队版支持 20 台设备和大流量，选套餐时先确认常用设备数和每月流量消耗。",
+          "AI_VISUAL_TITLE": "kawakityy 套餐选择",
+          "AI_HIGHLIGHT_1": "三档月付，按流量区分",
+          "AI_HIGHLIGHT_2": "年付更省，最长整年周期",
+          "AI_HIGHLIGHT_3": "多设备在线，最高 20 台",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURES_INTRO": "选套餐时先看设备数和月流量，再看线路类型和续费周期，避免为用不到的资源付费。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按日常同时在线设备数对号入座。",
+          "AI_FEATURE_TITLE_2": "按流量选档",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量，高频看视频或远程办公优先考虑旗舰版与团队版。",
+          "AI_FEATURE_TITLE_3": "按周期选档",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付折算更划算，长期使用可选年付锁定整年价格与流量额度。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，配置时以订阅导入为主，按设备系统挑选合适的客户端即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备数与流量需求挑选。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_GUIDE_INTRO": "从选套餐到客户端导入订阅，三步即可开始使用 kawakityy。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版中选定一档并完成订阅。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与网络环境，核对该套餐支持的同时在线设备数量。",
+          "AI_STEP_TITLE_3": "依客户端文档配置订阅",
+          "AI_STEP_TEXT_3": "打开所选客户端，按该客户端文档导入订阅信息，保存后连接节点即可使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_CLOSING_TEXT": "确认设备数与流量档位后订阅 kawakityy，按客户端文档导入订阅即可开始使用。",
+          "AI_FAQ_ANSWER_1": "基础版 100GB/月，支持 3 台设备；旗舰版 300GB/月，支持 5 台设备；团队版 1000GB/月，支持 20 台设备。按人数和流量选即可。",
+          "AI_FAQ_ANSWER_2": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年，相当于比月付节省两个月费用。",
+          "AI_FAQ_ANSWER_3": "下单后获取订阅链接，在对应客户端里选择从 URL 导入或粘贴订阅，更新节点后选择延迟较低的线路连接。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线，对游戏延迟和跨国会议更友好；同时全节点支持原生流媒体解锁。团队版另有 VIP 高带宽节点。",
+          "AI_FAQ_ANSWER_5": "设备数量超出套餐限制时，建议升级旗舰版或团队版。按年付可以锁定更长周期，也方便多人分摊费用。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐选择。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别适合多少人用？",
+          "AI_FAQ_QUESTION_2": "按年付比按月付省多少？",
+          "AI_FAQ_QUESTION_3": "订阅链接怎么导入客户端？",
+          "AI_FAQ_QUESTION_4": "IPLC 专线对哪些场景有帮助？",
+          "AI_FAQ_QUESTION_5": "多人共用时选哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "tyy66.cn",
+    "host": "tyy66.cn"
+  },
+  "file_hashes": {
+    "index.html": "8bc8fdb99854332812e554db5238daaa433f6db613d5f1e8ba6af9da1b92668f",
+    "sitemap.xml": "5930bceb62fe30e0d84741799954d6aa2fff6a7359df19979b902fd95bad02e1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ff269b14988879c98b1210b8ab582b9536ce6ad5a73b25240fde9d8bef66b6ca",
+    "robots.txt": "6ad018fa08d57ef3edfd0fdda38c916bb2a2a3bafac96283c4e8a37bd962f6e1",
+    "316786f2a8fdacfa7dc9a0e233f0e86f.txt": "4dc92a7324dd82aed770415954545fba5dcd9353383cfe86af419b063a7a8735"
+  },
+  "revision": "e5b817dcc63cb134426357b126e99328633bab790722f3ab71e9d4fd9a91d872"
+}
